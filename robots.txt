@@ -1,0 +1,4 @@
+# Ready to deploy with the corporate site.
+# Search engines should ignore this site; Apple's reviewer can open pages directly.
+User-agent: *
+Disallow: /
